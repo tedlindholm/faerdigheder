@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="600" viewBox="0 0 360 600" role="img" aria-labelledby="mobile-title mobile-description" font-family="system-ui, sans-serif">
+  <title id="mobile-title">Basket with an offline message and retained discount code</title>
+  <desc id="mobile-description">A mobile basket below the top safe area shows an offline banner. The code SUMMER10 remains in the field and the total is £40.00. Apply sits above the bottom safe area.</desc>
+  <rect x="1" y="1" width="358" height="598" rx="24" fill="#fff" stroke="#64748b"/>
+  <path d="M2 42H358 M2 566H358" fill="none" stroke="#64748b" stroke-dasharray="4 4"/>
+  <rect x="129" y="11" width="102" height="18" rx="9" fill="#0f172a"/>
+  <text x="18" y="25" fill="#334155" font-size="11">Top safe area</text>
+  <text x="18" y="68" fill="#0f172a" font-size="18" font-weight="600">Basket</text>
+  <rect x="16" y="84" width="328" height="42" rx="6" fill="#fef3c7"/>
+  <text x="28" y="110" fill="#78350f" font-size="14">Offline. Reconnect to apply your code.</text>
+  <text x="18" y="150" fill="#475569" font-size="12">Pull down to refresh the basket after reconnecting.</text>
+  <path d="M16 166H344" fill="none" stroke="#cbd5e1"/>
+  <text x="18" y="196" fill="#0f172a" font-size="14">Discount code</text>
+  <rect x="16" y="207" width="328" height="44" rx="6" fill="#fff" stroke="#64748b"/>
+  <text x="28" y="235" fill="#0f172a" font-size="16">SUMMER10</text>
+  <rect x="16" y="207" width="328" height="44" rx="6" fill="none" stroke="#b91c1c" stroke-dasharray="6 4"/>
+  <path d="M28 251v17" stroke="#b91c1c" stroke-dasharray="6 4"/>
+  <text x="24" y="285" fill="#b91c1c" font-size="13">Keep the typed code offline.</text>
+  <text x="18" y="330" fill="#0f172a" font-size="16" font-weight="600">Total</text>
+  <text x="342" y="330" text-anchor="end" fill="#0f172a" font-size="16" font-weight="600">£40.00</text>
+  <rect x="16" y="504" width="328" height="48" rx="8" fill="#e2e8f0"/>
+  <text x="180" y="534" text-anchor="middle" fill="#475569" font-size="16" font-weight="600">Apply</text>
+  <text x="18" y="587" fill="#334155" font-size="11">Bottom safe area</text>
+  <rect x="126" y="581" width="108" height="4" rx="2" fill="#0f172a"/>
+</svg>
